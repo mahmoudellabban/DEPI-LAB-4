@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 1: Student Form Management</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a href="../index.html" class="back-btn">
+                <i class="fas fa-arrow-left"></i> Back to Exercises
+            </a>
+            <h1>Exercise 1: Student Form Management</h1>
+            <p class="subtitle">Complete student form with validation, filtering, and sorting</p>
+        </header>
+        
+        <div class="instructions">
+            <h2><i class="fas fa-info-circle"></i> Requirements</h2>
+            <ul>
+                <li>Student name must not be empty, should not be repeated, and should be capitalized when added</li>
+                <li>Student grade must be between 0 and 100</li>
+                <li>Filter table by failed (grade &lt; 60) or success (grade &gt;= 60) students</li>
+                <li>Sort table by name or grade</li>
+                <li>All validations should show error messages, not alerts</li>
+            </ul>
+        </div>
+        
+        <div class="form-section">
+            <h2><i class="fas fa-user-plus"></i> Add New Student</h2>
+            <div class="controls">
+                <div class="form-group">
+                    <label for="studentName">
+                        <i class="fas fa-user-graduate"></i> Student Name
+                    </label>
+                    <input type="text" id="studentName" placeholder="Enter student name">
+                    <div class="error-message" id="nameError"></div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="studentGrade">
+                        <i class="fas fa-percentage"></i> Student Grade (0-100)
+                    </label>
+                    <input type="number" id="studentGrade" min="0" max="100" value="50">
+                    <div class="error-message" id="gradeError"></div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="department">
+                        <i class="fas fa-building"></i> Department
+                    </label>
+                    <select id="department">
+                        <option value="SD">Software Development (SD)</option>
+                        <option value="OS">Operating Systems (OS)</option>
+                        <option value="EL">Electronics (EL)</option>
+                    </select>
+                </div>
+                
+                <div class="form-group" style="justify-content: flex-end;">
+                    <button id="addBtn" class="btn-primary">
+                        <i class="fas fa-plus-circle"></i> Add Student
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="controls-section">
+            <div class="controls">
+                <div class="form-group">
+                    <label for="filter">
+                        <i class="fas fa-filter"></i> Filter Students
+                    </label>
+                    <select id="filter">
+                        <option value="all">All Students</option>
+                        <option value="failed">Failed (Grade &lt; 60)</option>
+                        <option value="success">Success (Grade &gt;= 60)</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="sort">
+                        <i class="fas fa-sort-amount-down"></i> Sort By
+                    </label>
+                    <select id="sort">
+                        <option value="name">Name (A-Z)</option>
+                        <option value="name-desc">Name (Z-A)</option>
+                        <option value="grade">Grade (Low to High)</option>
+                        <option value="grade-desc">Grade (High to Low)</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+        
+        <div class="table-section">
+            <h2><i class="fas fa-table"></i> Students Table</h2>
+            <div class="table-container">
+                <table id="studentTable">
+                    <thead>
+                        <tr>
+                            <th>Department</th>
+                            <th>Student Name</th>
+                            <th>Student Grade</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="studentTableBody">
+                        <!-- Table rows will be added here by JavaScript -->
+                    </tbody>
+                </table>
+                <div class="empty-message" id="emptyTableMessage">
+                    No students found. Add your first student above!
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

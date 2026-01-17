@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 3: Falling Egg Game</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a href="../index.html" class="back-btn">
+                <i class="fas fa-arrow-left"></i> Back to Exercises
+            </a>
+            <h1>Exercise 3: Falling Egg Game</h1>
+            <p class="subtitle">Catch falling eggs with a basket</p>
+        </header>
+        
+        <div class="instructions">
+            <h2><i class="fas fa-info-circle"></i> Instructions</h2>
+            <p>Move the basket with your mouse to catch the falling eggs. If you catch an egg, you score points. If you miss, the egg breaks on the ground.</p>
+            <div class="instructions-details">
+                <div class="instruction-item">
+                    <i class="fas fa-egg" style="color: #F39C12;"></i>
+                    <span>Egg falls from top to bottom</span>
+                </div>
+                <div class="instruction-item">
+                    <i class="fas fa-mouse-pointer" style="color: #3498DB;"></i>
+                    <span>Move basket with mouse</span>
+                </div>
+                <div class="instruction-item">
+                    <i class="fas fa-basketball-ball" style="color: #8E44AD;"></i>
+                    <span>Catch eggs to score points</span>
+                </div>
+                <div class="instruction-item">
+                    <i class="fas fa-times-circle" style="color: #E74C3C;"></i>
+                    <span>Eggs break when they hit ground</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="game-info">
+            <div class="info-card">
+                <i class="fas fa-trophy"></i>
+                <div class="info-value" id="score">0</div>
+                <div class="info-label">Score</div>
+            </div>
+            <div class="info-card">
+                <i class="fas fa-egg"></i>
+                <div class="info-value" id="eggsCaught">0</div>
+                <div class="info-label">Eggs Caught</div>
+            </div>
+            <div class="info-card">
+                <i class="fas fa-broken-egg"></i>
+                <div class="info-value" id="eggsBroken">0</div>
+                <div class="info-label">Eggs Broken</div>
+            </div>
+            <div class="info-card">
+                <i class="fas fa-clock"></i>
+                <div class="info-value" id="timeLeft">60</div>
+                <div class="info-label">Time Left</div>
+            </div>
+        </div>
+        
+        <div class="controls">
+            <button id="startBtn" class="btn-primary">
+                <i class="fas fa-play-circle"></i> Start Game
+            </button>
+            <button id="pauseBtn" class="btn-secondary" disabled>
+                <i class="fas fa-pause-circle"></i> Pause
+            </button>
+            <button id="resetBtn" class="btn-secondary">
+                <i class="fas fa-redo"></i> Reset Game
+            </button>
+            <div class="difficulty-selector">
+                <label for="difficulty">Difficulty:</label>
+                <select id="difficulty">
+                    <option value="easy">Easy</option>
+                    <option value="medium" selected>Medium</option>
+                    <option value="hard">Hard</option>
+                </select>
+            </div>
+        </div>
+        
+        <div class="game-container" id="gameContainer">
+            <div class="game-message" id="gameMessage">
+                <h2>Ready to Play?</h2>
+                <p>Click "Start Game" to begin catching eggs!</p>
+                <button id="startFromMessage" class="btn-primary">
+                    <i class="fas fa-play-circle"></i> Start Game
+                </button>
+            </div>
+            <div class="basket" id="basket">
+                <i class="fas fa-basketball-ball"></i>
+            </div>
+            <!-- Eggs will be added here by JavaScript -->
+        </div>
+        
+        <div class="high-scores">
+            <h2><i class="fas fa-crown"></i> High Scores</h2>
+            <div class="scores-list" id="scoresList">
+                <div class="score-entry">1. 250 points</div>
+                <div class="score-entry">2. 180 points</div>
+                <div class="score-entry">3. 150 points</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

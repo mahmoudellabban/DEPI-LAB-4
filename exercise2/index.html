@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 2: Clickable Boxes</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a href="../index.html" class="back-btn">
+                <i class="fas fa-arrow-left"></i> Back to Exercises
+            </a>
+            <h1>Exercise 2: Clickable Boxes</h1>
+            <p class="subtitle">Interactive boxes that create copies when clicked</p>
+        </header>
+        
+        <div class="instructions">
+            <h2><i class="fas fa-info-circle"></i> Instructions</h2>
+            <p>Click on any box to create a copy at the end. The clicked box becomes non-clickable, and the new box becomes clickable.</p>
+        </div>
+        
+        <div class="stats">
+            <div class="stat-card">
+                <i class="fas fa-box"></i>
+                <div class="stat-value" id="boxCount">3</div>
+                <div class="stat-label">Total Boxes</div>
+            </div>
+            <div class="stat-card">
+                <i class="fas fa-mouse-pointer"></i>
+                <div class="stat-value" id="clickableCount">3</div>
+                <div class="stat-label">Clickable Boxes</div>
+            </div>
+            <div class="stat-card">
+                <i class="fas fa-clone"></i>
+                <div class="stat-value" id="copiesMade">0</div>
+                <div class="stat-label">Copies Made</div>
+            </div>
+        </div>
+        
+        <div class="box-container" id="boxContainer">
+            <!-- Boxes will be added here by JavaScript -->
+        </div>
+        
+        <div class="controls">
+            <button id="resetBtn" class="btn-secondary">
+                <i class="fas fa-redo"></i> Reset Boxes
+            </button>
+            <button id="addRandomBtn" class="btn-primary">
+                <i class="fas fa-plus-square"></i> Add Random Box
+            </button>
+        </div>
+        
+        <div class="log-section">
+            <h2><i class="fas fa-history"></i> Activity Log</h2>
+            <div class="log-container" id="logContainer">
+                <div class="log-entry">Page loaded. Initial boxes created.</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

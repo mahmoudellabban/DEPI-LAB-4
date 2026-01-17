@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Lab 4</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            width: 100%;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 30px;
+            background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+            color: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        .exercises-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+        
+        .exercise-card {
+            background-color: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+        
+        .exercise-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+        
+        .exercise-number {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #2575fc;
+            margin-bottom: 10px;
+        }
+        
+        .exercise-title {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            color: #333;
+        }
+        
+        .exercise-description {
+            color: #666;
+            margin-bottom: 20px;
+        }
+        
+        .exercise-features {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        
+        .exercise-features li {
+            padding: 5px 0;
+            padding-left: 25px;
+            position: relative;
+        }
+        
+        .exercise-features li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #4CAF50;
+            font-weight: bold;
+        }
+        
+        .card-1 { border-top: 5px solid #FF6B6B; }
+        .card-2 { border-top: 5px solid #4ECDC4; }
+        .card-3 { border-top: 5px solid #FFD166; }
+        .card-4 { border-top: 5px solid #6A11CB; }
+        
+        @media (max-width: 768px) {
+            .exercises-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>JavaScript Lab 4</h1>
+        </header>
+        
+        <div class="exercises-grid">
+            <a href="exercise1/index.html" class="exercise-card card-1">
+                <div class="exercise-number">Exercise 1</div>
+                <h2 class="exercise-title">Student Form Management</h2>
+                <p class="exercise-description">Complete student form with validation, filtering, and sorting capabilities.</p>
+                <ul class="exercise-features">
+                    <li>Form validation with error messages</li>
+                    <li>No duplicate student names</li>
+                    <li>Auto-capitalization of names</li>
+                    <li>Grade filtering (pass/fail)</li>
+                    <li>Sorting by name and grade</li>
+                </ul>
+            </a>
+            
+            <a href="exercise2/index.html" class="exercise-card card-2">
+                <div class="exercise-number">Exercise 2</div>
+                <h2 class="exercise-title">Clickable Boxes</h2>
+                <p class="exercise-description">Interactive boxes that create copies when clicked.</p>
+                <ul class="exercise-features">
+                    <li>Three colorful boxes</li>
+                    <li>Click to create copies</li>
+                    <li>Original becomes non-clickable</li>
+                    <li>New boxes are clickable</li>
+                    <li>Visual feedback on interaction</li>
+                </ul>
+            </a>
+            
+            <a href="exercise3/index.html" class="exercise-card card-3">
+                <div class="exercise-number">Exercise 3</div>
+                <h2 class="exercise-title">Falling Egg Game</h2>
+                <p class="exercise-description">Catch falling eggs with a basket in this interactive game.</p>
+                <ul class="exercise-features">
+                    <li>Egg falls from top to bottom</li>
+                    <li>Move basket with mouse</li>
+                    <li>Catch eggs to score points</li>
+                    <li>Eggs break when they hit ground</li>
+                    <li>Start/Reset game controls</li>
+                </ul>
+            </a>
+            
+            <a href="exercise4/index.html" class="exercise-card card-4">
+                <div class="exercise-number">Exercise 4</div>
+                <h2 class="exercise-title">To-Do List Organizer</h2>
+                <p class="exercise-description">Organize your tasks with this feature-rich to-do list.</p>
+                <ul class="exercise-features">
+                    <li>Add new tasks</li>
+                    <li>Mark tasks as done/undone</li>
+                    <li>Delete tasks</li>
+                    <li>Task counter</li>
+                    <li>Visual status indicators</li>
+                </ul>
+            </a>
+        </div>
+    </div>
+</body>
+</html>

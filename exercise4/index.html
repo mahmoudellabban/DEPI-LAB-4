@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 4: To-Do List Organizer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a href="../index.html" class="back-btn">
+                <i class="fas fa-arrow-left"></i> Back to Exercises
+            </a>
+            <h1>Exercise 4: To-Do List Organizer</h1>
+            <p class="subtitle">Organize your tasks efficiently</p>
+        </header>
+        
+        <div class="app-container">
+            <div class="todo-header">
+                <h2><i class="fas fa-tasks"></i> To Do Organizer</h2>
+                <div class="date-display" id="currentDate"></div>
+            </div>
+            
+            <div class="add-task-section">
+                <div class="input-group">
+                    <input type="text" id="todoInput" placeholder="Enter a new task...">
+                    <button id="addTodoBtn" class="btn-primary">
+                        <i class="fas fa-plus"></i> Add
+                    </button>
+                </div>
+                <div class="task-priority">
+                    <label>Priority:</label>
+                    <div class="priority-options">
+                        <button class="priority-btn low active" data-priority="low">Low</button>
+                        <button class="priority-btn medium" data-priority="medium">Medium</button>
+                        <button class="priority-btn high" data-priority="high">High</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="stats-section">
+                <div class="stat-item">
+                    <i class="fas fa-clipboard-list"></i>
+                    <div>
+                        <div class="stat-value" id="totalTasks">0</div>
+                        <div class="stat-label">Total Tasks</div>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-check-circle"></i>
+                    <div>
+                        <div class="stat-value" id="completedTasks">0</div>
+                        <div class="stat-label">Completed</div>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <div class="stat-value" id="pendingTasks">0</div>
+                        <div class="stat-label">Pending</div>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-calendar-day"></i>
+                    <div>
+                        <div class="stat-value" id="todayTasks">0</div>
+                        <div class="stat-label">Today</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="filter-section">
+                <div class="filter-options">
+                    <button class="filter-btn active" data-filter="all">All Tasks</button>
+                    <button class="filter-btn" data-filter="pending">Pending</button>
+                    <button class="filter-btn" data-filter="completed">Completed</button>
+                </div>
+                <div class="sort-options">
+                    <label>Sort by:</label>
+                    <select id="sortSelect">
+                        <option value="added">Recently Added</option>
+                        <option value="priority">Priority</option>
+                        <option value="name">Name (A-Z)</option>
+                        <option value="dueDate">Due Date</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="todo-list-container">
+                <div class="empty-state" id="emptyState">
+                    <i class="fas fa-clipboard-list"></i>
+                    <h3>No tasks yet</h3>
+                    <p>Add your first task using the input above!</p>
+                </div>
+                <ul class="todo-list" id="todoList">
+                    <!-- Todo items will be added here by JavaScript -->
+                </ul>
+            </div>
+            
+            <div class="quick-actions">
+                <button id="markAllBtn" class="btn-secondary">
+                    <i class="fas fa-check-double"></i> Mark All as Done
+                </button>
+                <button id="clearCompletedBtn" class="btn-secondary">
+                    <i class="fas fa-trash-alt"></i> Clear Completed
+                </button>
+                <button id="saveTodosBtn" class="btn-primary">
+                    <i class="fas fa-save"></i> Save Tasks
+                </button>
+            </div>
+        </div>
+        
+        <div class="sample-tasks">
+            <h3><i class="fas fa-lightbulb"></i> Sample Tasks</h3>
+            <p>Click on any sample task to add it to your list:</p>
+            <div class="sample-tasks-list">
+                <div class="sample-task" data-task="Go to Gym">Go to Gym</div>
+                <div class="sample-task" data-task="Study JavaScript Course">Study JavaScript Course</div>
+                <div class="sample-task" data-task="Practice JS Minor Project">Practice JS Minor Project</div>
+                <div class="sample-task" data-task="Buy Groceries">Buy Groceries</div>
+                <div class="sample-task" data-task="Read a Book">Read a Book</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
